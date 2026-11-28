@@ -30,5 +30,6 @@ function mediaType(path:string):string {
   if(path.endsWith('.jpg')) return 'image/jpeg';
   if(path.endsWith('.ico')) return 'image/x-icon';
   if(path.endsWith('.webp')) return 'image/webp';
+  if(path.endsWith('.svg')) return 'image/svg+xml';
   return 'application/manifest+json';
 }

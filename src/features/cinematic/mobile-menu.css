@@ -7,7 +7,7 @@ html:has(.mobile-panel[open]){overflow:hidden}
 .mobile-panel-inner{isolation:isolate;position:relative;min-block-size:100%;padding:calc(env(safe-area-inset-top,0px) + clamp(.8rem,2.9svh,1.55rem)) clamp(1.65rem,8.6vw,5.6rem) env(safe-area-inset-bottom,0px)}
 .mobile-panel-header{display:flex;align-items:center;justify-content:space-between;gap:.9rem;position:relative;z-index:1}
 .mobile-panel-header .brand{font-size:clamp(.64rem,2.7vw,.99rem);gap:.7rem}
-.mobile-panel-header .brand svg{width:clamp(2.3rem,9vw,3.35rem);stroke:#ffd08a}
+.mobile-panel-header .brand .brand-mark{inline-size:clamp(2.3rem,9vw,3.35rem)}
 .mobile-panel-header .brand span{font-size:inherit}
 .mobile-panel-navigation{position:relative;z-index:1;margin-block-start:clamp(2.45rem,8.9svh,5.3rem)}
 .mobile-panel-navigation nav{display:block}

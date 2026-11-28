@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { en } from '../../../content/locales/en';
 import type { Service } from '../../../build/service-schema';
-import { renderBrowserBrand } from '../../shared/render/browser-brand';
+import { renderBrowserBrand, siteMark } from '../../shared/render/browser-brand';
 import { escapeHtml as esc } from '../../shared/render/escape-html';
 import { renderApproach } from './chapters/approach';
 import { renderDifferentiators } from './chapters/closing';
@@ -21,7 +21,7 @@ interface CinematicHome {
 
 export const cinematicSections=['hero','about','expertise','approach','markets','why-work-with-us','contact'] as const;
 
-const brand='<a class="brand" href="#hero" aria-label="Seamless Market Entry Advisory, beginning"><svg viewBox="0 0 60 44" aria-hidden="true"><path d="M5 34C18 31 31 15 50 8C65 2 49 24 37 28M8 38C25 42 53 22 54 21C65 18 47 38 32 40"/></svg><span>Seamless<br>Market Entry<br>Advisory</span></a>';
+const brand=`<a class="brand" href="#hero" aria-label="Seamless Market Entry Advisory, beginning"><img class="brand-mark" src="${siteMark}" width="44" height="44" alt=""><span>Seamless<br>Market Entry<br>Advisory</span></a>`;
 
 export function renderCinematicHome(input:CinematicHome):string {
   const template=readFileSync(new URL('./cinematic.html',import.meta.url),'utf8');
