@@ -229,3 +229,7 @@ T062 follows T060, T061 and T063. See the [static regional, contact and mobile A
 - [X] T067 Validate responsive layout, scroll reversal, depth, motion preferences and bundle performance. Capture reference-width desktop and mobile evidence (PA-13?15).
 
 See [final visual verification](validation/final-visual-refinements.md).
+
+## Our Team
+
+- [X] T068 Add the two company-supplied profiles and optimised portraits after Why Work With Us. Verify the order, both profiles and links from the desktop and mobile navigation with JavaScript enabled and disabled. Check both layouts with the continuous path (FR-001, FR-002, PA-16).

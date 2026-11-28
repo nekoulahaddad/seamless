@@ -4,8 +4,8 @@ export const en = {
   nav: [
     { id: 'about', label: 'About' }, { id: 'expertise', label: 'Expertise' },
     { id: 'approach', label: 'Our Approach' }, { id: 'markets', label: 'Our Markets' },
-    { id: 'why-work-with-us', label: 'Why Work With Us' }, { id: 'partners', label: 'Our Network' },
-    { id: 'contact', label: 'Contact' },
+    { id: 'why-work-with-us', label: 'Why Work With Us' }, { id: 'team', label: 'Our Team' },
+    { id: 'partners', label: 'Our Network' }, { id: 'contact', label: 'Contact' },
   ],
   consult: 'Book a Consultation',
 } as const;

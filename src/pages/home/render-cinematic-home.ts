@@ -10,6 +10,7 @@ import { renderFooter } from '../../shared/render/render-footer';
 import { fixtureProfile } from '../../../content/site-fixture';
 import { renderMarkets } from './chapters/markets';
 import { mobileNavigation } from './chapters/mobile-navigation';
+import { renderTeam } from '../../features/team/render-team';
 
 interface CinematicHome {
   head:string;
@@ -19,14 +20,14 @@ interface CinematicHome {
   services:readonly Service[];
 }
 
-export const cinematicSections=['hero','about','expertise','approach','markets','why-work-with-us','contact'] as const;
+export const cinematicSections=['hero','about','expertise','approach','markets','why-work-with-us','team','contact'] as const;
 
 const brand=`<a class="brand" href="#hero" aria-label="Seamless Market Entry Advisory, beginning"><img class="brand-mark" src="${siteMark}" width="44" height="44" alt=""><span>Seamless<br>Market Entry<br>Advisory</span></a>`;
 
 export function renderCinematicHome(input:CinematicHome):string {
   const template=readFileSync(new URL('./cinematic.html',import.meta.url),'utf8');
   const navigation=en.nav.map(({id,label})=>`<a href="#${id}">${esc(label)}</a>`).join('');
-  const sections=renderApproach()+renderMarkets()+renderDifferentiators()+renderContact(input.encodedAlias,input.disclosure);
+  const sections=renderApproach()+renderMarkets()+renderDifferentiators()+renderTeam()+renderContact(input.encodedAlias,input.disclosure);
   return template.replace('<!-- page-head -->',()=>renderBrowserBrand()+input.head)
     .replace('<!-- page-entry -->',()=>input.entry)
     .replace('<!-- approved-headline -->',()=>esc(en.hero.replace('Emerging Arab Markets.',''))+'<em>Emerging Arab Markets.</em>')

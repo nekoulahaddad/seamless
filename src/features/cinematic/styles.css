@@ -2,6 +2,7 @@
 @import "./branches.css";
 @import "./chapters.css";
 @import "./advantages.css";
+@import "../team/team.css";
 @import "../../shared/styles/footer.css";
 @import "./timeline.css";
 @import "./region.css";
