@@ -279,6 +279,6 @@ On 27 November 2026 the owner approved the complete prototype and authorized int
 
 ## Final visual refinements
 
-- **PA-13**. The replacement About photo uses the supplied scientist and dedicated full-width phone crop. Keep facial features, original blue lighting and reverse scroll timing. Remove the baked capsule around the pinch and register the animated capsule to the same point across viewport widths.
+- **PA-13**. The replacement About photo uses the supplied scientist and dedicated full-width phone crop. Keep facial features, original blue lighting and reverse scroll timing. Remove the baked capsule around the pinch and register the animated capsule to the same point across viewport widths. After mobile About motion completes, keep the photo-to-Expertise heading gap at or below 36 CSS pixels.
 - **PA-14**. Why Work With Us keeps the seven approved advantages in informational cards. Desktop uses a three-plus-four composition with artwork to the right. Mobile uses a vial composition followed by stacked cards. Keep the shared scroll path and the navy, turquoise and gold palette.
 - **PA-15**. Six independent objects travel a smooth 12-second ellipse around fixed vial and background layers. The objects rotate slightly and change scale and stacking as they orbit. Pause offscreen and with system reduced motion. The golden ellipse remains visible in all modes. Validate layout at 360, 390, 768, 1024, 1440 and 1920 CSS pixels. Record browser and performance results.

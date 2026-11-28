@@ -223,7 +223,9 @@ T062 follows T060, T061 and T063. See the [static regional, contact and mobile A
 
 ## Final visual refinements
 
-- [ ] T064 Replace the supplier photograph with the responsive scientist composition and register the existing capsule to the fingertips (PA-13).
-- [ ] T065 Render seven responsive advantage cards and six objects around a stationary vial with visibility and motion preferences respected (PA-14?15).
-- [ ] T066 Remove footer legal links and unused PDF configuration while preserving the footer credit and standalone legal pages (PA-09).
-- [ ] T067 Validate responsive layout, scroll reversal, depth, motion preferences and bundle performance. Capture reference-width desktop and mobile evidence (PA-13?15).
+- [X] T064 Replace the supplier photograph with the responsive scientist composition and register the existing capsule to the fingertips (PA-13).
+- [X] T065 Render seven responsive advantage cards and six objects around a stationary vial with visibility and motion preferences respected (PA-14?15).
+- [X] T066 Remove footer legal links and unused PDF configuration while preserving the footer credit and standalone legal pages (PA-09).
+- [X] T067 Validate responsive layout, scroll reversal, depth, motion preferences and bundle performance. Capture reference-width desktop and mobile evidence (PA-13?15).
+
+See [final visual verification](validation/final-visual-refinements.md).
